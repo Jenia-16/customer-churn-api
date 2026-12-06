@@ -1,0 +1,48 @@
+{
+  "model_name": "Gradient Boosting",
+  "target_column": "Exited",
+  "excluded_columns": [
+    "RowNumber",
+    "CustomerId",
+    "Surname"
+  ],
+  "feature_columns": [
+    "CreditScore",
+    "Geography",
+    "Gender",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "HasCrCard",
+    "IsActiveMember",
+    "EstimatedSalary"
+  ],
+  "categorical_features": [
+    "Geography",
+    "Gender"
+  ],
+  "numerical_features": [
+    "CreditScore",
+    "Age",
+    "Tenure",
+    "Balance",
+    "NumOfProducts",
+    "HasCrCard",
+    "IsActiveMember",
+    "EstimatedSalary"
+  ],
+  "selected_threshold": 0.2699999999999999,
+  "random_state": 42,
+  "test_metrics": {
+    "Model": "Gradient Boosting",
+    "Threshold": 0.2699999999999999,
+    "Accuracy": 0.842,
+    "Precision (churn)": 0.5982721382289417,
+    "Recall (churn)": 0.6805896805896806,
+    "F1 (churn)": 0.6367816091954023,
+    "ROC-AUC": 0.8695637085467594,
+    "Average Precision": 0.7173640818486035,
+    "Customers flagged (%)": 23.150000000000002
+  }
+}
