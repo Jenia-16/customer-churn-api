@@ -97,3 +97,11 @@ def predict(customer: CustomerFeatures) -> PredictionResponse:
             status_code=500,
             detail="An unexpected prediction error occurred."
         )
+@app.get("/")
+def root() -> dict:
+    return {
+        "message": "Customer Churn Prediction API",
+        "docs": "/docs",
+        "health": "/health",
+        "model_info": "/model-info"
+    }
