@@ -126,3 +126,17 @@ def test_extra_field_is_rejected():
     )
 
     assert response.status_code == 422
+
+def test_root_endpoint():
+    response = client.get("/")
+
+    assert response.status_code == 200
+
+    response_data = response.json()
+
+    assert response_data["message"] == (
+        "Customer Churn Prediction API"
+    )
+    assert response_data["docs"] == "/docs"
+    assert response_data["health"] == "/health"
+    assert response_data["model_info"] == "/model-info"
